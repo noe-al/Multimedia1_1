@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Botones elegantes -->
+    <color name="btn_primary">#1E88E5</color> <!-- Azul elegante -->
+    <color name="btn_secondary">#03DAC5</color> <!-- Verde agua -->
+    <color name="btn_success">#4CAF50</color> <!-- Verde confirmación -->
+    <color name="btn_error">#F44336</color> <!-- Rojo para cancelar -->
+</resources>
